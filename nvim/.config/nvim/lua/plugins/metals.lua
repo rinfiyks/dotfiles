@@ -20,7 +20,7 @@ return {
                 showImplicitArguments = true,
                 excludedPackages = { "akka.actor.typed.javadsl" },
                 serverProperties = { "-Xmx3g" },
-                serverVersion = "1.6.8",
+                serverVersion = "1.6.9",
             }
 
             config.capabilities = require("blink.cmp").get_lsp_capabilities()
