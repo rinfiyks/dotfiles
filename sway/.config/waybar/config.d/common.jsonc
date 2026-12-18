@@ -117,10 +117,18 @@
 
     "custom/tidal-volume": {
         "format": "<span font_family='Font Awesome 7 Free'></span> {text}",
-        "exec":  "bash ~/.config/waybar/scripts/tidal-volume.sh",
+        "exec":  "bash ~/.config/waybar/scripts/app-volume.sh tidal-hifi",
         "interval": 1,
-        "on-scroll-up": "bash ~/.config/waybar/scripts/tidal-volume-up.sh",
-        "on-scroll-down": "bash ~/.config/waybar/scripts/tidal-volume-down.sh"
+        "on-scroll-up": "bash ~/.config/waybar/scripts/app-volume.sh tidal-hifi up",
+        "on-scroll-down": "bash ~/.config/waybar/scripts/app-volume.sh tidal-hifi down"
+    },
+    "custom/client-volume": {
+        "format": "<span font_family='Font Awesome 7 Free'></span> {text}",
+        "exec":  "bash ~/.config/waybar/scripts/app-volume.sh client",
+        "interval": 1,
+        "on-click": "bash ~/.config/waybar/scripts/app-volume.sh client toggle",
+        "on-scroll-up": "bash ~/.config/waybar/scripts/app-volume.sh client up",
+        "on-scroll-down": "bash ~/.config/waybar/scripts/app-volume.sh client down"
     },
     "custom/now-playing": {
         "exec": "~/.config/waybar/scripts/now-playing.sh",

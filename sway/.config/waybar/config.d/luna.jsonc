@@ -4,6 +4,7 @@
         "custom/mute-status",
         "custom/now-playing",
         "custom/tidal-volume",
+        "custom/client-volume",
         "wireplumber",
         "cpu",
         "memory",
@@ -11,6 +12,10 @@
         "tray",
         "clock#time"
     ],
+
+  "temperature": {
+      "hwmon-path": "/sys/class/hwmon/hwmon4/temp1_input"
+  },
 
   "custom/mute-status": {
     "format": "{text}",
